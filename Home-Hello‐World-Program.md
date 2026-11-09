@@ -17,4 +17,5 @@ public class HelloWorld
 • public: This is an access modifier that makes the class accessible from anywhere in your project.
 • class: In Java, all code must reside inside a class. Think of a class as a blueprint or a container for your code.
 • HelloWorld: This is the name of the class. In Java, the name of the public class must exactly match the filename (e.g., this code must be saved in a file named HelloWorld.java).
-• { ... }: The opening curly brace starts the body of the class, and the closing brace at the very end finishes it.
+• { ... }: 
+The opening curly brace starts the body of the class, and the closing brace at the very end finishes it.
